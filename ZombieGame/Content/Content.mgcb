@@ -1,0 +1,86 @@
+
+#----------------------------- Global Properties ----------------------------#
+
+/outputDir:bin/$(Platform)
+/intermediateDir:obj/$(Platform)
+/platform:DesktopGL
+/config:
+/profile:Reach
+/compress:False
+
+#-------------------------------- References --------------------------------#
+
+
+#---------------------------------- Content ---------------------------------#
+
+#begin Animations.xml
+/copy:Animations.xml
+
+#begin Hands.xml
+/copy:Hands.xml
+
+#begin Sprites.xml
+/copy:Sprites.xml
+
+#begin SpriteSheets/Character_down_idle_no-hands-Sheet6.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255,0,255,255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:SpriteSheets/Character_down_idle_no-hands-Sheet6.png
+
+#begin SpriteSheets/Hands_down_idle-Sheet6.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255,0,255,255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:SpriteSheets/Hands_down_idle-Sheet6.png
+
+#begin SpriteSheets/Hands.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255,0,255,255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:SpriteSheets/Hands.png
+
+#begin SpriteSheets/Sheet.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255,0,255,255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:SpriteSheets/Sheet.png
+
+#begin Tiles/Background_Bleak-Yellow_TileSet.xml
+/copy:Tiles/Background_Bleak-Yellow_TileSet.xml
+
+#begin Tiles/Background_Dark-Green_TileSet.xml
+/copy:Tiles/Background_Dark-Green_TileSet.xml
+
+#begin Tiles/Buildings_gray_TileSet.xml
+/copy:Tiles/Buildings_gray_TileSet.xml
+
+#begin World.xml
+/importer:XmlImporter
+/processor:PassThroughProcessor
+/build:World.xml
+

@@ -1,0 +1,6 @@
+﻿<Content>
+  <AnimatedSprites>
+    <AnimatedSprite default="character_down_idle_no-hands" x="400" y="400" name="player" scale="4"
+      speed="5" layerDepth="0" boundsPadding="40" />
+  </AnimatedSprites>
+</Content>

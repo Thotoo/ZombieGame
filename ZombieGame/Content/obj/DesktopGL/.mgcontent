@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<SourceFileCollection xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Profile>Reach</Profile>
+  <Platform>DesktopGL</Platform>
+  <Config />
+  <SourceFiles>
+    <File>/home/thobiasb/Documents/Projects/ZombieGame/ZombieGame/ZombieGame/Content/SpriteSheets/Character_down_idle_no-hands-Sheet6.png</File>
+    <File>/home/thobiasb/Documents/Projects/ZombieGame/ZombieGame/ZombieGame/Content/SpriteSheets/Hands_down_idle-Sheet6.png</File>
+    <File>/home/thobiasb/Documents/Projects/ZombieGame/ZombieGame/ZombieGame/Content/SpriteSheets/Hands.png</File>
+    <File>/home/thobiasb/Documents/Projects/ZombieGame/ZombieGame/ZombieGame/Content/SpriteSheets/Sheet.png</File>
+    <File>/home/thobiasb/Documents/Projects/ZombieGame/ZombieGame/ZombieGame/Content/World.xml</File>
+  </SourceFiles>
+  <DestFiles>
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+  </DestFiles>
+</SourceFileCollection>

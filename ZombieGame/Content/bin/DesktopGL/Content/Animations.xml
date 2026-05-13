@@ -1,0 +1,71 @@
+﻿<Texture>
+  <Animations>
+    <Animation name="character_left_idle_no-hands" main="false" delay="0.2">
+      <Region width="10" height="16" x="0" y="0"/>
+      <Region width="10" height="16" x="10" y="0"/>
+      <Region width="10" height="16" x="20" y="0"/>
+      <Region width="10" height="16" x="30" y="0 "/>
+      <Region width="10" height="16" x="40" y="0 "/>
+      <Region width="10" height="16" x="50" y="0 "/>
+    </Animation>
+    <Animation name="character_up_idle_no-hands" main="true" delay="0.2">
+      <Region width="11" height="16" x="0" y="16"/>
+      <Region width="11" height="16" x="11" y="16"/>
+      <Region width="11" height="16" x="22" y="16"/>
+      <Region width="11" height="16" x="33" y="16"/>
+      <Region width="11" height="16" x="44" y="16"/>
+      <Region width="11" height="16" x="55" y="16"/>
+    </Animation>
+    <Animation name="character_down_idle_no-hands" main="false" delay="0.2">
+      <Region width="11" height="16" x="0" y="32"/>
+      <Region width="11" height="16" x="11" y="32"/>
+      <Region width="11" height="16" x="22" y="32"/>
+      <Region width="11" height="16" x="33" y="32"/>
+      <Region width="11" height="16" x="44" y="32"/>
+      <Region width="11" height="16" x="55" y="32"/>
+    </Animation>
+    <Animation name="character_right_idle_no-hands" main="false" delay="0.2">
+      <Region width="10" height="16" x="0" y="48"/>
+      <Region width="10" height="16" x="10" y="48"/>
+      <Region width="10" height="16" x="20" y="48"/>
+      <Region width="10" height="16" x="30" y="48"/>
+      <Region width="10" height="16" x="40" y="48"/>
+      <Region width="10" height="16" x="50" y="48"/>
+    </Animation>
+
+
+    <Animation name="character_right_walk_no-hands" main="false" delay="0.1">
+      <Region width="10" height="17" x="0" y="64"/>
+      <Region width="10" height="17" x="10" y="64"/>
+      <Region width="10" height="17" x="20" y="64"/>
+      <Region width="10" height="17" x="30" y="64"/>
+      <Region width="10" height="17" x="40" y="64"/>
+      <Region width="10" height="17" x="50" y="64"/>
+    </Animation>
+    <Animation name="character_down_walk_no-hands" main="false" delay="0.1">
+      <Region width="11" height="17" x="0" y="81"/>
+      <Region width="11" height="17" x="11" y="81"/>
+      <Region width="11" height="17" x="22" y="81"/>
+      <Region width="11" height="17" x="33" y="81"/>
+      <Region width="11" height="17" x="44" y="81"/>
+      <Region width="11" height="17" x="55" y="81"/>
+    </Animation>
+    <Animation name="character_up_walk_no-hands" main="false" delay="0.1">
+      <Region width="11" height="17" x="0" y="98"/>
+      <Region width="11" height="17" x="11" y="98"/>
+      <Region width="11" height="17" x="22" y="98"/>
+      <Region width="11" height="17" x="33" y="98"/>
+      <Region width="11" height="17" x="44" y="98"/>
+      <Region width="11" height="17" x="55" y="98"/>
+    </Animation>
+    <Animation name="character_left_walk_no-hands" main="false" delay="0.1">
+      <Region width="10" height="17" x="0" y="115"/>
+      <Region width="10" height="17" x="10" y="115"/>
+      <Region width="10" height="17" x="20" y="115"/>
+      <Region width="10" height="17" x="30" y="115"/>
+      <Region width="10" height="17" x="40" y="115"/>
+      <Region width="10" height="17" x="50" y="115"/>
+    </Animation>
+
+  </Animations>
+  </Texture>
