@@ -4,7 +4,7 @@ namespace MonoGameLibrary.Graphics;
 
 public class TileLayer
 {
-    public string Name { get; private set; }
-    public int Id {get; private set;}
+    public string Name { get; set; }
+    public float Id {get; set;}
     public List<TileChunk> Chunks = [];
 }

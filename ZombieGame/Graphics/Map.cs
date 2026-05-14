@@ -89,7 +89,8 @@ public class Map
             string name = XmlHelpers.ParseStringAttribute(layer, "name");
 
             TileLayer newLayer = new TileLayer();
-
+            newLayer.Id = id;
+            newLayer.Name = name;
             var chunks = layer.Element("data").Elements("chunk");
             foreach (var chunk in chunks)
             {
@@ -143,11 +144,13 @@ public class Map
 
                         if (gid == 0)
                             continue;
-                        
+                        if(gid == 873){
+                            System.Console.WriteLine(tileLayer.Id / 10);
+                        }
                         TextureRegion region = GetById(gid);
                         region.Draw(
                             spriteBatch,
-                            new Vector2((x * TileWidth) + (tileChunk.Position.X * TileWidth), y * TileHeight + tileChunk.Position.Y),
+                            new Vector2((x * TileWidth) + (tileChunk.Position.X * TileWidth), (y * TileHeight) + (tileChunk.Position.Y * TileHeight)),
                             Color.White, 0f, Vector2.Zero, 1f, SpriteEffects.None, tileLayer.Id / 10
                         );
                     }
