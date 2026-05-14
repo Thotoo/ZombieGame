@@ -1,0 +1,48 @@
+# Build results
+bin/
+obj/
+
+# MonoGame generated content
+Content/bin/
+Content/obj/
+
+# Rider
+.idea/
+
+# VS Code
+.vscode/
+
+# Visual Studio
+.vs/
+
+# User-specific files
+*.user
+*.suo
+*.userprefs
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# NuGet
+*.nupkg
+
+# JetBrains Rider
+*.sln.iml
+
+# MonoGame pipeline cache
+*.mgcontent
+
+# Backup files
+*.bak
+
+# Linux temporary files
+*~
+
+# Ignore generated executables
+*.exe
+*.dll
+*.so

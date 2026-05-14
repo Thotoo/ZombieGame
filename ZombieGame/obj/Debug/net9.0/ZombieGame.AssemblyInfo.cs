@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ZombieGame")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c432f01df6d16a254cefa52b0acbdf6d4356a629")]
 [assembly: System.Reflection.AssemblyProductAttribute("ZombieGame")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ZombieGame")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

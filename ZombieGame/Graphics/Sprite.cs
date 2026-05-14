@@ -18,7 +18,7 @@ public class Sprite
     public Vector2 Scale { get; set; } = Vector2.One;
     public Vector2 Origin { get; set; } = Vector2.Zero;
     public SpriteEffects Effects { get; set; } = SpriteEffects.None;
-    public float LayerDepth { get; set; } = 0f;
+    public float LayerDepth { get; set; }
     public float Width => Region.Width;
     public float Height => Region.Height;
     public Vector2 Velocity = Vector2.Zero;

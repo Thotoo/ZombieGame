@@ -16,9 +16,11 @@ public class Game1 : Core
     private TextureAtlas playerAtlas;
     private KeyboardInfo keyboardInfo;
     private MouseInfo mouseInfo;
+    private Map _map;
     private List<AnimatedSprite> inWorldSprites = new List<AnimatedSprite>();
     public Game1() : base("Zombie Game", 1920, 1080, false)
     {
+        _map = new Map(Content, "World.xml");
         Texture2D PlayerSheet = Content.Load<Texture2D>("SpriteSheets/Sheet");
         Texture2D hands = Content.Load<Texture2D>("SpriteSheets/Hands");
         playerAtlas = new TextureAtlas(PlayerSheet);
@@ -28,6 +30,7 @@ public class Game1 : Core
         mouseInfo = new MouseInfo();
         Player player = new Player(keyboardInfo, playerAtlas, hands, mouseInfo);
         inWorldSprites.Add(player);
+
     }
 
     protected override void Initialize()
@@ -62,10 +65,13 @@ public class Game1 : Core
             samplerState: SamplerState.PointClamp,
             transformMatrix: Camera2D.GetViewMatrix()
         );
+        
         foreach (AnimatedSprite animatedSprite in inWorldSprites)
         {
             animatedSprite.Draw(SpriteBatch);
         }
+
+        _map.Draw(SpriteBatch);
         SpriteBatch.End();
         base.Draw(gameTime);
     }

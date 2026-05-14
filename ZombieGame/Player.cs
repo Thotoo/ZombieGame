@@ -36,9 +36,9 @@ public class Player : AnimatedSprite
         LayerDepth = 0f;
         Hands = new Sprite(new TextureRegion(handsTexture, 0, 0, handsTexture.Width, handsTexture.Height)); 
         
-        Hands.LayerDepth = 0.1f;
+        Hands.LayerDepth = 0.5f;
         mouseInfo = _mouseInfo;
-
+        LayerDepth = 0.5f;
         CenterOrigin();
         Hands.CenterOrigin();
     }

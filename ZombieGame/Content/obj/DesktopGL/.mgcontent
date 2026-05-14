@@ -8,9 +8,13 @@
     <File>/home/thobiasb/Documents/Projects/ZombieGame/ZombieGame/ZombieGame/Content/SpriteSheets/Hands_down_idle-Sheet6.png</File>
     <File>/home/thobiasb/Documents/Projects/ZombieGame/ZombieGame/ZombieGame/Content/SpriteSheets/Hands.png</File>
     <File>/home/thobiasb/Documents/Projects/ZombieGame/ZombieGame/ZombieGame/Content/SpriteSheets/Sheet.png</File>
-    <File>/home/thobiasb/Documents/Projects/ZombieGame/ZombieGame/ZombieGame/Content/World.xml</File>
+    <File>/home/thobiasb/Documents/Projects/ZombieGame/ZombieGame/ZombieGame/Content/Tiles/Background_Bleak-Yellow_TileSet.png</File>
+    <File>/home/thobiasb/Documents/Projects/ZombieGame/ZombieGame/ZombieGame/Content/Tiles/Background_Dark-Green_TileSet.png</File>
+    <File>/home/thobiasb/Documents/Projects/ZombieGame/ZombieGame/ZombieGame/Content/Tiles/Background_Green_TileSet.png</File>
   </SourceFiles>
   <DestFiles>
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
     <File xsi:nil="true" />
     <File xsi:nil="true" />
     <File xsi:nil="true" />

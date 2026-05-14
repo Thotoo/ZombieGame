@@ -2,9 +2,9 @@
 <map version="1.10" tiledversion="1.12.0" orientation="orthogonal" renderorder="right-down"
   width="30" height="20" tilewidth="16" tileheight="16" infinite="1" nextlayerid="3"
   nextobjectid="1">
-  <tileset firstgid="1" source="Background_Dark-Green_TileSet.tsx" />
-  <tileset firstgid="409" source="Background_Bleak-Yellow_TileSet.tsx" />
-  <tileset firstgid="817" source="Buildings_gray_TileSet.tsx" />
+  <tileset firstgid="1" source="Tiles/Background_Dark-Green_TileSet.tsx" />
+  <tileset firstgid="409" source="Tiles/Background_Bleak-Yellow_TileSet.tsx" />
+  <tileset firstgid="817" source="Tiles/Buildings_gray_TileSet.tsx" />
   <layer id="1" name="Tile Layer 1" width="30" height="20">
     <data encoding="csv">
       <chunk x="0" y="0" width="16" height="16">

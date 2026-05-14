@@ -70,17 +70,63 @@
 /processorParam:TextureFormat=Color
 /build:SpriteSheets/Sheet.png
 
+#begin Tiles/Background_Bleak-Yellow_TileSet.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255,0,255,255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Tiles/Background_Bleak-Yellow_TileSet.png
+
 #begin Tiles/Background_Bleak-Yellow_TileSet.xml
 /copy:Tiles/Background_Bleak-Yellow_TileSet.xml
+
+#begin Tiles/Background_Dark-Green_TileSet.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255,0,255,255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Tiles/Background_Dark-Green_TileSet.png
 
 #begin Tiles/Background_Dark-Green_TileSet.xml
 /copy:Tiles/Background_Dark-Green_TileSet.xml
 
+#begin Tiles/Background_Green_TileSet.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255,0,255,255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Tiles/Background_Green_TileSet.png
+
 #begin Tiles/Buildings_gray_TileSet.xml
 /copy:Tiles/Buildings_gray_TileSet.xml
 
+#begin Tiles/Buildings/Buildings_gray_TileSet.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255,0,255,255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:Tiles/Buildings/Buildings_gray_TileSet.png
+
 #begin World.xml
-/importer:XmlImporter
-/processor:PassThroughProcessor
-/build:World.xml
+/copy:World.xml
 
