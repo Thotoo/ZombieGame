@@ -26,9 +26,11 @@ public class Sprite
     public int CurrentMovementSpeed = 1;
     public int BoundsPadding = 0;
     public Direction LookDirection { get; set; } = Direction.Down;
+    public bool CanCollide = false;
+    public Map map;
     public Sprite() { }
     public Sprite(TextureRegion region)
-    {   
+    {
         Region = region;
     }
     public void CenterOrigin()
@@ -36,9 +38,44 @@ public class Sprite
         Origin = new Vector2(Region.Width, Region.Height) * 0.5f;
     }
     public virtual void Draw(SpriteBatch spriteBatch)
-    { 
-
+    {
         Region.Draw(spriteBatch, Position, Color, Rotation, Origin, Scale, Effects, LayerDepth);
+    }
+
+    public virtual void Update(GameTime gameTime)
+    {
+        
+        Vector2 newPosition = Position + Velocity * CurrentMovementSpeed;
+        if (CanCollide)
+        {
+            if(map == null){
+                throw new System.Exception("you need to set the map when use collision");
+            }
+            Rectangle newBounds = new Rectangle(
+            (int)newPosition.X,
+            (int)newPosition.Y,
+            (int)Width,
+            (int)Height);
+            bool collided = false;
+
+            foreach (var bound in map.Colliders)
+            {
+                if (bound.Intersects(newBounds))
+                {
+                    collided = true;
+                    break;
+                }
+            }
+            if (!collided)
+            {
+                PreviousPosition = Position;
+                Position = newPosition;
+            }
+        }
+        else
+        {
+            Position = newPosition;
+        }
     }
 
     public Vector2 WorldOrigin => Position * 0.5f;

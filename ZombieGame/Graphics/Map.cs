@@ -21,6 +21,7 @@ public class Map
     private int TileHeight;
     private int TilesInWidth;
     private int TilesInHeight;
+    public List<Rectangle> Colliders { get; private set; } = new List<Rectangle>();
     public Map(ContentManager content, string FileName)
     {
         LoadFromFile(content, FileName);
@@ -38,6 +39,7 @@ public class Map
                 SetMapProp(_map);
                 CreateTileSets(_map, content);
                 LoadMapData(_map);
+                LoadBounds(_map);
             }
         }
     }
@@ -49,6 +51,23 @@ public class Map
         TilesInWidth = XmlHelpers.ParseIntAttribute(_map, "width");
     }
 
+    private void LoadBounds(XElement _map){
+        var objectGroup = _map.Element("objectgroup");
+        if(XmlHelpers.ParseStringAttribute(objectGroup, "name") != "Colliders"){
+            return;
+        }
+        var objects = objectGroup.Elements("object");
+        foreach (var bound in objects)
+        {
+            int x = XmlHelpers.ParseIntAttribute(bound, "x");
+            int y = XmlHelpers.ParseIntAttribute(bound, "y");
+            int width = XmlHelpers.ParseIntAttribute(bound, "width");
+            int height = XmlHelpers.ParseIntAttribute(bound, "height");
+            Colliders.Add(new Rectangle(x, y, width, height));
+            System.Console.WriteLine("added collider");
+        }
+    }
+
     private void CreateTileSets(XElement _map, ContentManager content)
     {
         var TileSets = _map.Elements("tileset");
@@ -56,6 +75,7 @@ public class Map
         {
 
             string tileSetFile = Path.ChangeExtension(XmlHelpers.ParseStringAttribute(tileSet, "source"), ".xml");
+            tileSetFile = Path.Combine("Tiles", tileSetFile);
             string FilePath = Path.Combine(content.RootDirectory, tileSetFile);
             int firstId = XmlHelpers.ParseIntAttribute(tileSet, "firstgid");
             using (Stream stream = TitleContainer.OpenStream(FilePath))
@@ -144,9 +164,6 @@ public class Map
 
                         if (gid == 0)
                             continue;
-                        if(gid == 873){
-                            System.Console.WriteLine(tileLayer.Id / 10);
-                        }
                         TextureRegion region = GetById(gid);
                         region.Draw(
                             spriteBatch,

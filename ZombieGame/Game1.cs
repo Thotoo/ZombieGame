@@ -28,7 +28,7 @@ public class Game1 : Core
 
         keyboardInfo = new KeyboardInfo();
         mouseInfo = new MouseInfo();
-        Player player = new Player(keyboardInfo, playerAtlas, hands, mouseInfo);
+        Player player = new Player(keyboardInfo, playerAtlas, hands, mouseInfo, _map);
         inWorldSprites.Add(player);
 
     }

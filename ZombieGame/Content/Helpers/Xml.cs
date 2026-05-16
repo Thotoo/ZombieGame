@@ -1,3 +1,4 @@
+using System;
 using System.Xml.Linq;
 
 namespace MonoGameLibrary.Xml;
@@ -11,7 +12,11 @@ public static class XmlHelpers
 
     public static int ParseIntAttribute(XElement element, string attribute)
     {
-        return int.Parse(element.Attribute(attribute).Value);
+        string value = element.Attribute(attribute).Value;
+
+        float number = float.Parse(value);
+
+        return (int)MathF.Round(number);
     }
 
     public static bool ParseBoolAttribute(XElement element, string attribute)

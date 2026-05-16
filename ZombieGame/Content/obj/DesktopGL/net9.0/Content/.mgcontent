@@ -4,6 +4,18 @@
   <Platform>DesktopGL</Platform>
   <Config />
   <SourceFiles>
+    <File>/home/thobiasb/Documents/Projects/ZombieGame/ZombieGame/ZombieGame/Content/Character/Character_down_run_no-hands-Sheet6.png</File>
+    <File>/home/thobiasb/Documents/Projects/ZombieGame/ZombieGame/ZombieGame/Content/Character/Character_down_run-Sheet6.png</File>
+    <File>/home/thobiasb/Documents/Projects/ZombieGame/ZombieGame/ZombieGame/Content/Character/Character_side_run_no-hands-Sheet6.png</File>
+    <File>/home/thobiasb/Documents/Projects/ZombieGame/ZombieGame/ZombieGame/Content/Character/Character_side_run-Sheet6.png</File>
+    <File>/home/thobiasb/Documents/Projects/ZombieGame/ZombieGame/ZombieGame/Content/Character/Character_side-left_run_no-hands-Sheet6.png</File>
+    <File>/home/thobiasb/Documents/Projects/ZombieGame/ZombieGame/ZombieGame/Content/Character/Character_side-left_run-Sheet6.png</File>
+    <File>/home/thobiasb/Documents/Projects/ZombieGame/ZombieGame/ZombieGame/Content/Character/Character_up_run_no-hands-Sheet6.png</File>
+    <File>/home/thobiasb/Documents/Projects/ZombieGame/ZombieGame/ZombieGame/Content/Character/Character_up_run-Sheet6.png</File>
+    <File>/home/thobiasb/Documents/Projects/ZombieGame/ZombieGame/ZombieGame/Content/Hands_down_run-Sheet6.png</File>
+    <File>/home/thobiasb/Documents/Projects/ZombieGame/ZombieGame/ZombieGame/Content/Hands_Side_run-Sheet6.png</File>
+    <File>/home/thobiasb/Documents/Projects/ZombieGame/ZombieGame/ZombieGame/Content/Hands_side-left_run-Sheet6.png</File>
+    <File>/home/thobiasb/Documents/Projects/ZombieGame/ZombieGame/ZombieGame/Content/Hands_Up_run-Sheet6.png</File>
     <File>/home/thobiasb/Documents/Projects/ZombieGame/ZombieGame/ZombieGame/Content/SpriteSheets/Character_down_idle_no-hands-Sheet6.png</File>
     <File>/home/thobiasb/Documents/Projects/ZombieGame/ZombieGame/ZombieGame/Content/SpriteSheets/Hands_down_idle-Sheet6.png</File>
     <File>/home/thobiasb/Documents/Projects/ZombieGame/ZombieGame/ZombieGame/Content/SpriteSheets/Hands.png</File>
@@ -14,6 +26,18 @@
     <File>/home/thobiasb/Documents/Projects/ZombieGame/ZombieGame/ZombieGame/Content/Tiles/Buildings/Buildings_gray_TileSet.png</File>
   </SourceFiles>
   <DestFiles>
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
     <File xsi:nil="true" />
     <File xsi:nil="true" />
     <File xsi:nil="true" />

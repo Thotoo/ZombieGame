@@ -48,3 +48,17 @@
 /home/thobiasb/Documents/Projects/ZombieGame/ZombieGame/ZombieGame/obj/Debug/net9.0/ZombieGame.genruntimeconfig.cache
 /home/thobiasb/Documents/Projects/ZombieGame/ZombieGame/ZombieGame/obj/Debug/net9.0/ref/ZombieGame.dll
 /home/thobiasb/Documents/Projects/ZombieGame/ZombieGame/ZombieGame/bin/Debug/net9.0/Content/Tiles/Buildings/Buildings_gray_TileSet.xnb
+/home/thobiasb/Documents/Projects/ZombieGame/ZombieGame/ZombieGame/bin/Debug/net9.0/Content/Character_down_run-Sheet6.xnb
+/home/thobiasb/Documents/Projects/ZombieGame/ZombieGame/ZombieGame/bin/Debug/net9.0/Content/Character_side_run-Sheet6.xnb
+/home/thobiasb/Documents/Projects/ZombieGame/ZombieGame/ZombieGame/bin/Debug/net9.0/Content/Hands_down_run-Sheet6.xnb
+/home/thobiasb/Documents/Projects/ZombieGame/ZombieGame/ZombieGame/bin/Debug/net9.0/Content/Hands_side-left_run-Sheet6.xnb
+/home/thobiasb/Documents/Projects/ZombieGame/ZombieGame/ZombieGame/bin/Debug/net9.0/Content/Hands_Side_run-Sheet6.xnb
+/home/thobiasb/Documents/Projects/ZombieGame/ZombieGame/ZombieGame/bin/Debug/net9.0/Content/Hands_Up_run-Sheet6.xnb
+/home/thobiasb/Documents/Projects/ZombieGame/ZombieGame/ZombieGame/bin/Debug/net9.0/Content/Character/Character_down_run-Sheet6.xnb
+/home/thobiasb/Documents/Projects/ZombieGame/ZombieGame/ZombieGame/bin/Debug/net9.0/Content/Character/Character_down_run_no-hands-Sheet6.xnb
+/home/thobiasb/Documents/Projects/ZombieGame/ZombieGame/ZombieGame/bin/Debug/net9.0/Content/Character/Character_side-left_run-Sheet6.xnb
+/home/thobiasb/Documents/Projects/ZombieGame/ZombieGame/ZombieGame/bin/Debug/net9.0/Content/Character/Character_side-left_run_no-hands-Sheet6.xnb
+/home/thobiasb/Documents/Projects/ZombieGame/ZombieGame/ZombieGame/bin/Debug/net9.0/Content/Character/Character_side_run-Sheet6.xnb
+/home/thobiasb/Documents/Projects/ZombieGame/ZombieGame/ZombieGame/bin/Debug/net9.0/Content/Character/Character_side_run_no-hands-Sheet6.xnb
+/home/thobiasb/Documents/Projects/ZombieGame/ZombieGame/ZombieGame/bin/Debug/net9.0/Content/Character/Character_up_run-Sheet6.xnb
+/home/thobiasb/Documents/Projects/ZombieGame/ZombieGame/ZombieGame/bin/Debug/net9.0/Content/Character/Character_up_run_no-hands-Sheet6.xnb

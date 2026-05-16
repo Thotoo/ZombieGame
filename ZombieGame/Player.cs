@@ -17,11 +17,11 @@ public class Player : AnimatedSprite
     private MouseInfo mouseInfo;
     private Sprite Hands;
     private const int HANDS_DISTANCE = 5;
-    public Player(KeyboardInfo _keyboardInfo, TextureAtlas playerAtlas, Texture2D handsTexture, MouseInfo _mouseInfo)
+    public Player(KeyboardInfo _keyboardInfo, TextureAtlas playerAtlas, Texture2D handsTexture, MouseInfo _mouseInfo, Map _map)
     {
         Position = new Vector2(10, 10);
         keyboardInfo = _keyboardInfo;
-
+        map = _map;
         idleDown = playerAtlas.Animations["character_down_idle_no-hands"];
         idleLeft = playerAtlas.Animations["character_left_idle_no-hands"];
         idleRight = playerAtlas.Animations["character_right_idle_no-hands"];
@@ -35,7 +35,7 @@ public class Player : AnimatedSprite
         LookDirection = Direction.Down;
         LayerDepth = 0f;
         Hands = new Sprite(new TextureRegion(handsTexture, 0, 0, handsTexture.Width, handsTexture.Height)); 
-        
+        CanCollide = true;
         Hands.LayerDepth = 0.5f;
         mouseInfo = _mouseInfo;
         LayerDepth = 0.5f;
@@ -108,17 +108,17 @@ public class Player : AnimatedSprite
     }
 
     private void HandleHands()
-{
-    Vector2 mousePosition = new Vector2(mouseInfo.X, mouseInfo.Y);
+    {
+        Vector2 mousePosition = new Vector2(mouseInfo.X, mouseInfo.Y);
 
-    Vector2 direction = mouseInfo.WorldPosition - Position;
+        Vector2 direction = mouseInfo.WorldPosition - Position;
 
-    if (direction != Vector2.Zero)
-        direction.Normalize();
+        if (direction != Vector2.Zero)
+            direction.Normalize();
 
-    Hands.Position = Position + direction * HANDS_DISTANCE;
+        Hands.Position = Position + direction * HANDS_DISTANCE;
 
-}
+    }
 
     public override void Draw(SpriteBatch spriteBatch)
     {

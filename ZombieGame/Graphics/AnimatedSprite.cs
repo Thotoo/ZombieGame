@@ -33,7 +33,7 @@ public class AnimatedSprite : Sprite
         Animation = animation;
     }
 
-    public virtual void Update(GameTime gameTime)
+    public override void Update(GameTime gameTime)
     {
         _elapsed += gameTime.ElapsedGameTime;
 
@@ -49,34 +49,6 @@ public class AnimatedSprite : Sprite
 
         }
         Region = Animation.Frames[_currentFrame];
-        Vector2 newPosition = Position + Velocity * CurrentMovementSpeed;
-        Position = newPosition;
-        return;
-
-        // Rectangle newBounds = new Rectangle(
-        //     (int)newPosition.X + BoundsPadding,
-        //     (int)newPosition.Y + BoundsPadding,
-        //     (int)Width - BoundsPadding * 2,
-        //     (int)Height - BoundsPadding * 2
-        // );
-
-        // bool collided = false;
-
-        // foreach (var bound in bounds)
-        // {
-        //     if (bound.Intersects(newBounds))
-        //     {
-        //         collided = true;
-        //         System.Console.WriteLine("banaan");
-        //         break;
-        //     }
-        // }
-
-        // if (!collided)
-        // {
-        //     PreviousPosition = Position;
-        //     Position = newPosition;
-        // }
-
+        base.Update(gameTime);
     }
 }

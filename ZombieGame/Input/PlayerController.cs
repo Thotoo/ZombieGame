@@ -19,6 +19,7 @@ public class PlayerController
     public PlayerController(AnimatedSprite animatedSprite, KeyboardInfo keyboardInfo, TextureAtlas textureAtlas)
     {
         _animatedSprite = animatedSprite;
+        _animatedSprite.CanCollide = true;
         _keyboardInfo = keyboardInfo;
         walkRight = textureAtlas.Animations["walk-right"];
         walkLeft  = textureAtlas.Animations["walk-left"];
